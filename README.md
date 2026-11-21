@@ -7,7 +7,7 @@ Connect Claude, ChatGPT, Cursor and other MCP clients to your [Needle](https://u
 [![Add Needle to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=needle&config=eyJ1cmwiOiJodHRwczovL2FwaS51c2VuZWVkbGUubmV0L21jcCJ9)
 
 - **URL:** `https://api.useneedle.net/mcp` (Streamable HTTP)
-- **Auth:** sign in with your Needle account (OAuth), or an API key from Needle **Settings → API & MCP**. Growth and Scale plans, and the free 7-day trial (full access, no card).
+- **Auth:** sign in with your Needle account (OAuth), or an API key from Needle **Settings → API & MCP**. Included in the Growth and Scale plans. The free 7-day trial doesn't include API or MCP access.
 - **Changes:** [CHANGELOG.md](CHANGELOG.md). Tools and fields are never renamed or removed.
 - **Docs:** [useneedle.net/docs/mcp](https://useneedle.net/docs/mcp) (tools, limits, errors) and the [REST API](https://useneedle.net/docs/api)
 
