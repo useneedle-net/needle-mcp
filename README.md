@@ -15,7 +15,7 @@ Connect Claude, ChatGPT, Cursor and other MCP clients to your [Needle](https://u
 
 **claude.ai and Claude Desktop:** open [Needle in Claude's connector directory](https://claude.ai/directory/connectors/needle), or go to Settings → Connectors, find **Needle** and click **Connect**. Sign in to Needle and choose **Allow**. If the directory is not available in your workspace, choose **Add custom connector** and paste `https://api.useneedle.net/mcp`.
 
-**ChatGPT:** Plugins → **Add** → **Add custom MCP server**. Enter `https://api.useneedle.net/mcp`, keep **Authentication** on **OAuth**, tick **I understand and want to continue**, then **Create** and **Connect**. Sign in to Needle and choose **Allow**.
+**ChatGPT:** Needle is in ChatGPT's plugin directory: [open it](https://chatgpt.com/plugins/plugin_asdk_app_6ae86ee23da48191babcb8224d4a2840), click **Add**, sign in to Needle and choose **Allow**.
 
 **Claude Code**
 
