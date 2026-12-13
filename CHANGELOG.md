@@ -2,6 +2,16 @@
 
 The Needle MCP server (`https://api.useneedle.net/mcp`) and REST API (`https://api.useneedle.net/v1`) share one version. Tools, endpoints, inputs and output fields are never renamed or removed; a breaking change would get a new major version and at least a month in which the old behaviour keeps working.
 
+## 1.4.0 (2026-12-12)
+
+- New tool `get_market_report` (REST `GET /v1/brands/{id}/market-report`): a brand's weekly market report, built each Monday from the posts Needle saved for it. Themes with example quotes (cut from the posts, not rewritten), questions asked more than once, and competitor mentions with the change from the week before. `report` is `null` until the first report; `week_start` reads one of the `available_weeks` (12 kept). Scope `leads:read`.
+
+## 1.3.0 (2026-12-12)
+
+- New tool `record_lead_outcome` (REST `PATCH /v1/leads/{id}/outcome`): record what a reply led to (`conversation`, `signup`, `customer`; `none` clears), with an optional `reply_url` and `note`. Only for leads marked replied or done; otherwise `invalid_request` with `details.reason` `lead_not_replied` (or `reply_url_mismatch` for a link on another site).
+- Leads gain optional `replied_at`, `outcome` and `outcome_at`; `get_lead` also returns `reply_url` and `outcome_note`.
+- `lead.status_changed` webhook events for outcome changes made through the API or MCP carry `change.source: "api"`.
+
 ## 1.2.0 (2026-11-07)
 
 - Tool errors now carry the same fields as REST errors: after the `code: message` line comes a JSON line with `details` (for example the running search's `search_id`), `doc_url` and `request_id`.
